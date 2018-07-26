@@ -25,6 +25,6 @@ e select one interface name :
 
 ## 1.2. Command line options
 This implementation requires specifying one parameter when starting the application, and others are optional:
-* **-i _interface-name_** : As presented in the previous logs, this argument allows to choose on which interface RELOAD.js will listen.
-* **--overlay-name _name_** : This option allows you to directly choose the name of the overlay to join when the configuration file has several overlays.
-* **--port _port_number_**: This option changes the default port used by a RELOAD.js instance (6084).
+* **-i [_interface-name_]** : As presented in the previous logs, this argument allows to choose on which interface RELOAD.js will listen.
+* **--overlay-name [_name_]** : This option allows you to directly choose the name of the overlay to join when the configuration file has several overlays.
+* **--port [_port_number_]**: This option changes the default port used by a RELOAD.js instance (6084).
