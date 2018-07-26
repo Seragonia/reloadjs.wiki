@@ -39,4 +39,13 @@ Here you can configure some options used locally to generate certificates or log
 | ------------ | ------------- |
 | **logOptions** | This option allows you to enable or disable different log levels. <br> - debug <br> - info <br> - error <br> - warning |
 | **logTypes** | NOT USED YET. |
-| **selfSignedCertificate** | Information required to create a self-signed certificate. Attention, the common name must be the same for all peers in the same RELOAD network. |
+| **selfSignedCertificate** | Information required to create a self-signed certificate. Be careful, the common name must be the same for all peers in the same RELOAD network. |
+
+### 1.3.2. utils/config.json
+Here you can configure some options used locally to generate certificates or logs.
+
+| Option Name | Description |
+| ------------ | ------------- |
+| **listenport** | (Default: 6084). The default port used if RELOAD.js is launched without the --port option |
+| **modeClient** | Set it to True to launch a RELOAD.js instance in Client mode (a client does not route messages). |
+| **forceLocalConfig** | (Default: true). If set to true, Reload will use the local overlay configuration file `(/config-reload-selfsigned.xml)`. Else, it will use the RELOAD.js configuration server which is the **overlay-name** value (see below). |
