@@ -98,5 +98,9 @@ You should then see logs as follows:
 [INFO    | 14:53:42] : Kinds signatures OK!
 [INFO    | 14:53:42] : Attributes OK!
 [INFO    | 14:53:42] : Starting the bootstrapping.
-[INFO    | 14:53:42] : Starting TURN server (51.38.176.180:3478)
+[INFO    | 14:53:42] : Starting TURN server (127.0.0.1:6084)
 ```
+The BP is now listening!
+### 1.5. Start a peer
+Now we want to create a peer who will connect to the BP. 
+To do this, we will simply remove the --first option, and specify a different port. It is not necessary to change the port if you launch the client on another machine, since the port will not be used by the BP.
