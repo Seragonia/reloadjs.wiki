@@ -14,8 +14,8 @@ The source code is published under **BSD License** by Thales Group.
 
 ## Use
 ### Get started
-* [Getting Started guide](https://github.com/Seragonia/reloadjs/wiki/Getting-Started) : All you need to know to run RELOAD.js.
-* [Configuration guide](https://github.com/Seragonia/reloadjs/wiki/Configuration-Guide) : This guide explains all possible configurations of RELOAD.js
+1. [Getting Started guide](https://github.com/Seragonia/reloadjs/wiki/1.-Getting-Started) : All you need to know to run RELOAD.js.
+2. [Configuration guide](https://github.com/Seragonia/reloadjs/wiki/2.-Configuration-Guide) : This guide explains all possible configurations of RELOAD.js
 ### Support / Get Help
 * [FAQ](https://github.com/Seragonia/reloadjs/wiki/FAQ)
 
