@@ -76,6 +76,16 @@ We then obtain the following command:
 > node reload.js --first -i lo
 ```
 You should then get logs as follows:
+<details> 
+  <h2>Q1: What is the best Language in the World?</h2>
+   <p> <li>A1: JavaScript </li>
+```
+[INFO    | 14:53:40] : Starting RELOADjs...
+[INFO    | 14:53:40] : Self signed certificate sucessfully loaded.
+[INFO    | 14:53:40] : Parsing the configuration file...
+[DEBUG   | 14:53:40] : Loading the testOverlay.com1 overlay.```</p> 
+</details>
+
 <details>
     <summary>AAAA</summary>
     <p>
