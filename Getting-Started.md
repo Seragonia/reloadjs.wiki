@@ -104,3 +104,14 @@ The BP is now listening!
 ### 1.5. Start a peer
 Now we want to create a peer who will connect to the BP. 
 To do this, we will simply remove the --first option, and specify a different port. It is not necessary to change the port if you launch the client on another machine, since the port will not be used by the BP.
+```bash
+> node reload.js -i 'lo' --port 9040
+```
+You should then see logs as follows:
+```
+...
+[INFO    | 15:28:57] : Connected to the bootstrap peer (127.0.0.1:6084)
+[INFO    | 15:28:57] : Sending attach request with the local node id.
+[INFO    | 15:28:57] : Attach Answer received from XXXXXXXX.
+[INFO    | 15:28:57] : ICE: Add new connection (XXXXXXXX)
+```
