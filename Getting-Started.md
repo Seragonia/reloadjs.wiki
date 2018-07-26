@@ -35,10 +35,8 @@ In RELOAD.js, you will find two configuration files to configure your use of the
 ### 1.3.1. utils/clientConfig.json
 Here you can configure some options used locally to generate certificates or logs.
 
-Option Name | Description
------------- | -------------
-**logOptions** | This option allows you to enable or disable different log levels.
------------- | -------------
-**logTypes** | NOT USED YET.
------------- | -------------
-**selfSignedCertificate** | Information required to create a self-signed certificate. Attention, the common name must be the same for all peers in the same RELOAD network. 
+| Option Name | Description |
+| ------------ | ------------- |
+| **logOptions** | This option allows you to enable or disable different log levels. |
+| **logTypes** | NOT USED YET. |
+| **selfSignedCertificate** | Information required to create a self-signed certificate. Attention, the common name must be the same for all peers in the same RELOAD network. |
