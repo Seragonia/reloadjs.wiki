@@ -33,7 +33,7 @@ This implementation requires specifying one parameter when starting the applicat
 
 ## 1.3. RELOAD.js Configuration
 In RELOAD.js, you will find two configuration files to configure your use of the solution. 
-### 1.3.1. utils/clientConfig.json
+### 1.3.1. /utils/clientConfig.json
 Here you can configure some options used locally to generate certificates or logs.
 
 | Option Name | Description |
@@ -42,7 +42,7 @@ Here you can configure some options used locally to generate certificates or log
 | **logTypes** | NOT BINDED YET. |
 | **selfSignedCertificate** | Information required to create a self-signed certificate. Be careful, the common name must be the same for all peers in the same RELOAD network. |
 
-### 1.3.2. utils/config.json
+### 1.3.2. /utils/config.json
 Here you can configure options used to connect the network.
 
 | Option Name | Description |
@@ -51,3 +51,5 @@ Here you can configure options used to connect the network.
 | **modeClient** | Set it to True to launch a RELOAD.js instance in Client mode (a client does not route messages). |
 | **forceLocalConfig** | (Default: true). If set to true, Reload will use the local overlay configuration file `(/config-reload-selfsigned.xml)`. Else, it will use the RELOAD.js configuration server which is the **overlay-name** value (see below). |
 | **listenport** | (Default: 6084). The default port used if RELOAD.js is launched without the --port option |
+| **stunServer1/<br>stunServer2** | Two STUN serveur Urls to be used during Attach Procedures (a complete list of public/free STUN servers can be used [here](https://gist.github.com/mondain/b0ec1cf5f60ae726202e). |
+| **overlayName** | (Default: 'localhost'). The name of the overlay you want to join. According to the RFC, this name is also the configuration server Name. E.g., if your server is 192.168.1.34, then the overlay name SHOULD be the IPv4 address. |
