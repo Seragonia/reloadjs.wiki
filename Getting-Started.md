@@ -9,7 +9,16 @@ First, you must download the latest release on the GitHub in zip or via the foll
 ```bash
 > git clone https://github.com/Seragonia/reloadjs.git
 ```
-Next, install the project dependencies. To do this, run the following command:
+Next, install the project dependencies. To do this, place yourself in the folder, and then run the following command:
 ```bash
+> # cd reloadjs
 > npm i
+```
+Test if the project starts. If you get a similar message, then it's okay.
+```
+> node reload.js
+[ERROR   | 12:03:15] : You must launch RELOADjs with a -i (network interface) parameter. Pleas
+e select one interface name :
+[INFO    | 12:03:15] : Wi-Fi:XXX.XXX.XXX.XXX
+[INFO    | 12:03:15] : Loopback Pseudo-Interface 1:127.0.0.1
 ```
