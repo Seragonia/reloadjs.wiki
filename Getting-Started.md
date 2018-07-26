@@ -30,4 +30,10 @@ This implementation requires specifying one parameter when starting the applicat
 * **--port [_port_number_]**: This option changes the default port used by a RELOAD.js instance (6084).
 * **--first**: Use this option to launch the bootstrap peer (BP).
 
-## 1.3. Configure a new instance
+## 1.3. RELOAD.js Configuration
+In RELOAD.js, you will find two configuration files to configure your use of the solution. 
+### 1.3.1. utils/clientConfig.json
+First Header | Second Header
+------------ | -------------
+Content cell 1 | Content cell 2
+Content column 1 | Content column 
