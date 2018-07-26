@@ -1,9 +1,9 @@
-# 1.1. Getting Started
+# 1. Getting Started
 
 For this guide, let us imagine that we want to connect two machines via this implementation of RELOAD.js.
 Initially, this guide will present how to do it locally, then directly online in a more complex network.
 
-## 1.1.1. Installing
+## 1.1. Installing
 
 First, you must download the latest release on the GitHub in zip or via the following command line (git must be in the environment variables):
 ```bash
@@ -22,3 +22,9 @@ e select one interface name :
 [INFO    | 12:03:15] : Wi-Fi:XXX.XXX.XXX.XXX
 [INFO    | 12:03:15] : Loopback Pseudo-Interface 1:127.0.0.1
 ```
+
+## 1.2. Command line options
+This implementation requires specifying one parameter when starting the application, and others are optional:
+* **-i _interface-name_** : As presented in the previous logs, this argument allows to choose on which interface RELOAD.js will listen.
+* **--overlay-name _name_** : This option allows you to directly choose the name of the overlay to join when the configuration file has several overlays.
+* **--port _port_number_**: This option changes the default port used by a RELOAD.js instance (6084).
