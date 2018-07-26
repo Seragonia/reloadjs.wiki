@@ -77,7 +77,8 @@ We then obtain the following command:
 ```
 You should then get logs as follows:
 <details>
-    <summary>AAAA</summary><p>
+    <summary>AAAA</summary>
+    <p>
 ```
 [INFO    | 14:53:40] : Starting RELOADjs...
 [INFO    | 14:53:40] : Self signed certificate sucessfully loaded.
