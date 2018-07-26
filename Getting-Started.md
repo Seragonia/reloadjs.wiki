@@ -76,6 +76,8 @@ We then obtain the following command:
 > node reload.js --first -i lo
 ```
 You should then get logs as follows:
+<details>
+    <summary>AAAA</summary><p>
 ```
 [INFO    | 14:53:40] : Starting RELOADjs...
 [INFO    | 14:53:40] : Self signed certificate sucessfully loaded.
@@ -137,3 +139,4 @@ EXTYzuZrCwBRTkw+oln+jzJe9qhw6yxE34QnhfCVhZBYxUgHt5QmK0w9AiBZGUty
 [INFO    | 14:53:42] : Starting TURN server (51.38.176.180:3478)
 [DEBUG   | 14:53:42] : Node listener launched.
 ```
+  </p></details>
