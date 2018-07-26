@@ -76,32 +76,64 @@ We then obtain the following command:
 > node reload.js --first -i lo
 ```
 You should then get logs as follows:
-<details> 
-  <summary> >> Click to unroll << </summary>
-   ```
-[INFO    | 14:42:48] : Starting RELOADjs...
-[INFO    | 14:42:48] : Self signed certificate sucessfully loaded.
-[INFO    | 14:42:48] : Parsing the configuration file...
-[DEBUG   | 14:42:48] : Loading the testOverlay.com1 overlay.
-[INFO    | 14:42:48] : No cache found for the 'testOverlay.com1' overlay.
-[INFO    | 14:42:48] : Overlay signature detected! Checking the overlay signature...
-[INFO    | 14:42:48] : Signature OK!
-[DEBUG   | 14:42:48] : Configuration file have at least the minimal configuration required.
-[DEBUG   | 14:42:48] : Overlay timestamp is valid.
-[INFO    | 14:42:48] : Checking all the attributes...
-[DEBUG   | 14:42:48] : Loading a X.509v3 certificate(s) from the configuration file.
-[DEBUG   | 14:42:48] : Successfully loaded certificate.
-[DEBUG   | 14:42:48] : Loading a X.509v3 certificate(s) from the configuration file.
-[DEBUG   | 14:42:48] : Successfully loaded certificate.
-[INFO    | 14:42:48] : 2 root certificate(s) (X.509v3) loaded for the selected overlay.
-[DEBUG   | 14:42:48] : Adding bootstrap node candidate: bootstrap-node(192.168.1.18:6084)
-[DEBUG   | 14:42:48] : Adding bootstrap node candidate: bootstrap-node(51.38.176.180:6084)
-[INFO    | 14:42:48] : Certificate exists !
-[INFO    | 14:42:48] : Checking all kinds signature...
-[INFO    | 14:42:48] : Kinds signatures OK!
-[INFO    | 14:42:48] : Attributes OK!
-[INFO    | 14:42:48] : Starting the bootstrapping.
-[INFO    | 14:42:48] : Starting TURN server (127.0.0.1:3478)
-[DEBUG   | 14:42:48] : Node listener launched.
 ```
-</details>
+[INFO    | 14:53:40] : Starting RELOADjs...
+[INFO    | 14:53:40] : Self signed certificate sucessfully loaded.
+[INFO    | 14:53:40] : Parsing the configuration file...
+[DEBUG   | 14:53:40] : Loading the testOverlay.com1 overlay.
+[INFO    | 14:53:40] : No cache found for the 'testOverlay.com1' overlay.
+[INFO    | 14:53:40] : Overlay signature detected! Checking the overlay signature...
+[INFO    | 14:53:40] : Signature OK!
+[DEBUG   | 14:53:40] : Configuration file have at least the minimal configuration required.
+[DEBUG   | 14:53:40] : Overlay timestamp is valid.
+[INFO    | 14:53:40] : Checking all the attributes...
+[DEBUG   | 14:53:40] : Loading a X.509v3 certificate(s) from the configuration file.
+[DEBUG   | 14:53:40] : Successfully loaded certificate.
+[DEBUG   | 14:53:40] : Loading a X.509v3 certificate(s) from the configuration file.
+[DEBUG   | 14:53:40] : Successfully loaded certificate.
+[INFO    | 14:53:40] : 2 root certificate(s) (X.509v3) loaded for the selected overlay.
+[DEBUG   | 14:53:40] : Adding bootstrap node candidate: bootstrap-node(192.168.1.18:6084)
+[DEBUG   | 14:53:40] : Adding bootstrap node candidate: bootstrap-node(51.38.176.180:6084)
+[DEBUG   | 14:53:40] : SubjectName of the self-signed certificate : reloadjs:51.38.176.1806084
+[INFO    | 14:53:40] : Generating the user self-signed certificate...
+[WARNING | 14:53:40] : Only the SHA1 digest is currently supported by this implementation
+[INFO    | 14:53:42] : Calculated NODE-ID (0) : 227e17eddd4376c5
+[INFO    | 14:53:42] : Calculated NODE-ID (1) : 307660a17b66db99
+[INFO    | 14:53:42] : Calculated NODE-ID (2) : 6dc6745d1ccd778a
+[INFO    | 14:53:42] : Calculated NODE-ID (3) : e6cb739121dcba80
+[INFO    | 14:53:42] : Calculated NODE-ID (4) : 591f9150f566b665
+[ NodeID { id: '227e17eddd4376c5', destinationType: 1 },
+  NodeID { id: '307660a17b66db99', destinationType: 1 },
+  NodeID { id: '6dc6745d1ccd778a', destinationType: 1 },
+  NodeID { id: 'e6cb739121dcba80', destinationType: 1 },
+  NodeID { id: '591f9150f566b665', destinationType: 1 } ]
+[DEBUG   | 14:53:42] : Certificate :
+-----BEGIN CERTIFICATE-----
+MIIDXDCCAkSgAwIBAgIBATANBgkqhkiG9w0BAQUFADBgMREwDwYDVQQDEwhyZWxv
+YWRqczELMAkGA1UEBhMCZnIxDzANBgNVBAgTBmZyYW5jZTEPMA0GA1UEBxMGQ2hv
+bGV0MQ0wCwYDVQQKEwR0ZXN0MQ0wCwYDVQQLEwR0ZXN0MB4XDTE4MDcyNjEyNTM0
+MloXDTE5MDcyNjEyNTM0MlowYDERMA8GA1UEAxMIcmVsb2FkanMxCzAJBgNVBAYT
+AmZyMQ8wDQYDVQQIEwZmcmFuY2UxDzANBgNVBAcTBkNob2xldDENMAsGA1UEChME
+dGVzdDENMAsGA1UECxMEdGVzdDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoC
+ggEBAJMVPiI3CUYqX7IebNMzkf6hDGitz/XjOSaKlWa3OvsQ5yozUEvDwCoeK67b
+98XztlZSzkHnJGi6ZHTPmyfJBvK0UgWuctJBcMuDJ/vuhI5OAAlpPn9n3Lpz0Nio
+iSLpke8z4IbGsnn9U3Pb/Ipo37IQUzDgxQ6tyOGo3svQTSSKlZfQeMOaPmMNUF/X
+49RTKFSJNKj7rUUNcKgs1VwKwHF85xFtGsZJxdc2lAEwlGZjKudIC3o98RBdxAQf
+5yOFZrTxvcCX0M+ZCd6l+0XNI5OL2d8xqUmHJHsjpF6bfa6bWRgthUE1SXXYV2Gt
+8T73u33Egk7kgC6W7CoeSNO1cOcCAwEAAaMhMB8wHQYJKoZIhvcNAQkCBBAyMjdl
+MTdlZGRkNDM3NmM1MA0GCSqGSIb3DQEBBQUAA4IBAQBUWW7h2r5QOWdOBDaln8lT
+nw0KF7ghFC1+1aXOIW5gqRJM0bicxl41Li9CMAik90sazQzsX69c3y5ypdOVQIV9
+g4Zkq+INHHD5nihPRtS5GFbmclVBgyNpvIejvN8W3tzvgwYgi/lyz7cNWxLHuGeF
+4Cq2YLfM27gxNgDFysqiWjRum+IV0ze4SriStTh0erVQgZb6YZaNAQq3RoFl2mLB
+uOlWm1DL69yBbDA+/rKf/dLHNhf6zchN0Jmd6pMqrxcOg8rRj4s03Uj4a2mFmToI
+EXTYzuZrCwBRTkw+oln+jzJe9qhw6yxE34QnhfCVhZBYxUgHt5QmK0w9AiBZGUty
+-----END CERTIFICATE-----
+
+[INFO    | 14:53:42] : Certificate sucessfully created.
+[INFO    | 14:53:42] : Checking all kinds signature...
+[INFO    | 14:53:42] : Kinds signatures OK!
+[INFO    | 14:53:42] : Attributes OK!
+[INFO    | 14:53:42] : Starting the bootstrapping.
+[INFO    | 14:53:42] : Starting TURN server (51.38.176.180:3478)
+[DEBUG   | 14:53:42] : Node listener launched.
+```
