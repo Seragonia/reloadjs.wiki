@@ -38,9 +38,9 @@ Here you can configure some options used locally to generate certificates or log
 | Option Name | Description |
 | ------------ | ------------- |
 | **logOptions** | This option allows you to enable or disable different log levels.
-* debug
-* info
-* error
+* debug |
+* info |
+* error |
 * warning |
 | **logTypes** | NOT USED YET. |
 | **selfSignedCertificate** | Information required to create a self-signed certificate. Attention, the common name must be the same for all peers in the same RELOAD network. |
