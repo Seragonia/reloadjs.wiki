@@ -17,8 +17,7 @@ Next, install the project dependencies. To do this, place yourself in the folder
 Test if the project starts. If you get a similar message, then it's okay.
 ```
 > node reload.js
-[ERROR   | 12:03:15] : You must launch RELOADjs with a -i (network interface) parameter. Pleas
-e select one interface name :
+[ERROR   | 12:03:15] : You must launch RELOADjs with a -i (network interface) parameter. Please select one interface name :
 [INFO    | 12:03:15] : Wi-Fi:XXX.XXX.XXX.XXX
 [INFO    | 12:03:15] : Loopback Pseudo-Interface 1:127.0.0.1
 ```
@@ -53,3 +52,26 @@ Here you can configure options used to connect the network.
 | **listenport** | (Default: 6084). The default port used if RELOAD.js is launched without the --port option |
 | **stunServer1/<br>stunServer2** | Two STUN serveur Urls to be used during Attach Procedures (a complete list of public/free STUN servers can be used [here](https://gist.github.com/mondain/b0ec1cf5f60ae726202e). |
 | **overlayName** | (Default: 'localhost'). The name of the overlay you want to join. According to the RFC, this name is also the configuration server Name. E.g., if your server is 192.168.1.34, then the overlay name **SHOULD** be the IPv4 address. |
+
+### 1.3.3. Overlay Configuration file
+If you want to edit or create the Overlay Configuration file, please read the [Configuration Guide](https://github.com/Seragonia/reloadjs/wiki/Configuration-Guide).
+
+### 1.4. Start the Bootstrap peer
+The bootstrap peer is the first node to join an overlay. He's the one who creates it. Since the RFC does not define a method to define whether a peer is a BP, this implementation proposes to use the `--first` option. In this section, we will start the bootstrap peer so that it starts listening.
+Since each computer can have different interfaces names, begin with this command :
+```bash
+> node reload.js --first
+```
+You will see something like this : 
+```
+> node reload.js
+[ERROR   | 14:34:06] : You must launch RELOADjs with a -i (network interface) parameter. Please select one interface name :
+[INFO    | 14:34:06] : lo:127.0.0.1
+[INFO    | 14:34:06] : ens3:???
+[INFO    | 14:34:06] : tun0:???
+```
+To start, take the name of the interface with IP address 127.0.0.1, or if you want to test directly on the network, take the one you want to use.
+We then obtain the following command: 
+```bash
+> node reload.js --first -i lo
+```
