@@ -1,1 +1,23 @@
-Welcome to the reloadjs wiki!
+Welcome to RELOAD.js's Wiki.
+Articles under the GNU General Public License only.
+
+# Contents
+
+ 1. [What is RELOAD.js ?](#discover)
+ 2. [Use the Implementation](#use)
+ 3. [Contribute to the project](#contribute)
+
+## Discover
+### What is RELOAD.js ?
+RELOAD.js is an implementation of the RFC6940 (_REsource LOcation And Discovery_). This technology allows the creation of decentralized networks that are resilient over time.
+The source code is published under **BSD License** by Thales Group.
+
+## Use
+### Get started
+* [Getting Started guide](https://github.com/Seragonia/reloadjs/wiki/Getting-Started) : All you need to know to run RELOAD.js.
+* [Configuration guide](https://github.com/Seragonia/reloadjs/wiki/Configuration-Guide) : This guide explains all possible configurations of RELOAD.js
+### Support / Get Help
+* [FAQ](https://github.com/Seragonia/reloadjs/wiki/FAQ)
+
+## Contribute
+If you wish to participate in the project, do not hesitate to contact the development team or to propose pull requests.
