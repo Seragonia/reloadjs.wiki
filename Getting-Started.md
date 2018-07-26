@@ -29,6 +29,7 @@ This implementation requires specifying one parameter when starting the applicat
 * **--overlay-name [_name_]** : This option allows you to directly choose the name of the overlay to join when the configuration file has several overlays.
 * **--port [_port_number_]**: This option changes the default port used by a RELOAD.js instance (6084).
 * **--first**: Use this option to launch the bootstrap peer (BP).
+* **--id [_id_]**: With this option, you can manually choose the peer's ID. Remember to use the -e option if you have already generated a certificate for this port, so that the changes take effect.
 
 ## 1.3. RELOAD.js Configuration
 In RELOAD.js, you will find two configuration files to configure your use of the solution. 
@@ -38,14 +39,15 @@ Here you can configure some options used locally to generate certificates or log
 | Option Name | Description |
 | ------------ | ------------- |
 | **logOptions** | This option allows you to enable or disable different log levels. <br> - debug <br> - info <br> - error <br> - warning |
-| **logTypes** | NOT USED YET. |
+| **logTypes** | NOT BINDED YET. |
 | **selfSignedCertificate** | Information required to create a self-signed certificate. Be careful, the common name must be the same for all peers in the same RELOAD network. |
 
 ### 1.3.2. utils/config.json
-Here you can configure some options used locally to generate certificates or logs.
+Here you can configure options used to connect the network.
 
 | Option Name | Description |
 | ------------ | ------------- |
 | **listenport** | (Default: 6084). The default port used if RELOAD.js is launched without the --port option |
 | **modeClient** | Set it to True to launch a RELOAD.js instance in Client mode (a client does not route messages). |
 | **forceLocalConfig** | (Default: true). If set to true, Reload will use the local overlay configuration file `(/config-reload-selfsigned.xml)`. Else, it will use the RELOAD.js configuration server which is the **overlay-name** value (see below). |
+| **listenport** | (Default: 6084). The default port used if RELOAD.js is launched without the --port option |
