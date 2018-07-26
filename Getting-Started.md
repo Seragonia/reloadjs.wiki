@@ -115,3 +115,11 @@ You should then see logs as follows:
 [INFO    | 15:28:57] : Attach Answer received from XXXXXXXX.
 [INFO    | 15:28:57] : ICE: Add new connection (XXXXXXXX)
 ```
+The peer is now connected!
+### 1.6. Connect peers from different networks
+To connect three peers together from different networks, you must:
+* Create the BP on a machine that will be directly accessible by both peers.
+* Add the IP address of the BP in the known list of bootstrap-peers or if `forceLocalConfig == false`, in the configuration file placed on the server.
+
+Launch the BP first, then the peers by choosing a network interface connected to the global network (ens3, Wi-Fi...).
+You should see logs indicating pings between the different peers. If so, then you have connected your peers correctly!
