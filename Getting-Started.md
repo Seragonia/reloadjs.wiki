@@ -28,6 +28,7 @@ This implementation requires specifying one parameter when starting the applicat
 * **--overlay-name [_name_]** : This option allows you to directly choose the name of the overlay to join when the configuration file has several overlays.
 * **--port [_port_number_]**: This option changes the default port used by a RELOAD.js instance (6084).
 * **--first**: Use this option to launch the bootstrap peer (BP).
+* **-e**: use this option to erase stored cache or certificate for the given _--overlay-name_ value (this second option is mandatory with _-e_).
 * **--id [_id_]**: With this option, you can manually choose the peer's ID. Remember to use the -e option if you have already generated a certificate for this port, so that the changes take effect.
 
 ## 1.3. RELOAD.js Configuration
@@ -49,7 +50,6 @@ Here you can configure options used to connect the network.
 | **listenport** | (Default: 6084). The default port used if RELOAD.js is launched without the --port option |
 | **modeClient** | Set it to True to launch a RELOAD.js instance in Client mode (a client does not route messages). |
 | **forceLocalConfig** | (Default: true). If set to true, Reload will use the local overlay configuration file `(/config-reload-selfsigned.xml)`. Else, it will use the RELOAD.js configuration server which is the **overlay-name** value (see below). |
-| **listenport** | (Default: 6084). The default port used if RELOAD.js is launched without the --port option |
 | **stunServer1/<br>stunServer2** | Two STUN serveur Urls to be used during Attach Procedures (a complete list of public/free STUN servers can be used [here](https://gist.github.com/mondain/b0ec1cf5f60ae726202e). |
 | **overlayName** | (Default: 'localhost'). The name of the overlay you want to join. According to the RFC, this name is also the configuration server Name. E.g., if your server is 192.168.1.34, then the overlay name **SHOULD** be the IPv4 address. |
 
@@ -75,3 +75,33 @@ We then obtain the following command:
 ```bash
 > node reload.js --first -i lo
 ```
+You should then get logs as follows:
+<details> 
+  <summary> >> Click to unroll << </summary>
+   ```
+[INFO    | 14:42:48] : Starting RELOADjs...
+[INFO    | 14:42:48] : Self signed certificate sucessfully loaded.
+[INFO    | 14:42:48] : Parsing the configuration file...
+[DEBUG   | 14:42:48] : Loading the testOverlay.com1 overlay.
+[INFO    | 14:42:48] : No cache found for the 'testOverlay.com1' overlay.
+[INFO    | 14:42:48] : Overlay signature detected! Checking the overlay signature...
+[INFO    | 14:42:48] : Signature OK!
+[DEBUG   | 14:42:48] : Configuration file have at least the minimal configuration required.
+[DEBUG   | 14:42:48] : Overlay timestamp is valid.
+[INFO    | 14:42:48] : Checking all the attributes...
+[DEBUG   | 14:42:48] : Loading a X.509v3 certificate(s) from the configuration file.
+[DEBUG   | 14:42:48] : Successfully loaded certificate.
+[DEBUG   | 14:42:48] : Loading a X.509v3 certificate(s) from the configuration file.
+[DEBUG   | 14:42:48] : Successfully loaded certificate.
+[INFO    | 14:42:48] : 2 root certificate(s) (X.509v3) loaded for the selected overlay.
+[DEBUG   | 14:42:48] : Adding bootstrap node candidate: bootstrap-node(192.168.1.18:6084)
+[DEBUG   | 14:42:48] : Adding bootstrap node candidate: bootstrap-node(51.38.176.180:6084)
+[INFO    | 14:42:48] : Certificate exists !
+[INFO    | 14:42:48] : Checking all kinds signature...
+[INFO    | 14:42:48] : Kinds signatures OK!
+[INFO    | 14:42:48] : Attributes OK!
+[INFO    | 14:42:48] : Starting the bootstrapping.
+[INFO    | 14:42:48] : Starting TURN server (127.0.0.1:3478)
+[DEBUG   | 14:42:48] : Node listener launched.
+```
+</details>
